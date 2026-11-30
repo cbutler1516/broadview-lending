@@ -40,3 +40,6 @@ On failure retain a draft and notify with the specific actionable failure; do no
 ## Boundaries
 
 Preserve HELOC/application URLs, contact options, backend, CRM, scoring, analytics, admin and compliance. Do not change DNS, billing, subscription settings or submit production test leads.
+
+## November 30 canonical repair
+Production and preview NEXT_PUBLIC_SITE_URL was corrected to https://www.broadviewlending.com during the user-authorized TikTok article release. The old Vercel-domain canonical blocker is resolved once this release passes live origin checks. Verify canonical, RSS and sitemap origins each release; do not rely on historical blocker logs.

@@ -1,0 +1,69 @@
+{
+  "slug": "seller-concessions-vs-price-reduction",
+  "title": "Seller concessions or a price reduction? Build a smarter home offer",
+  "excerpt": "Feeling squeezed by the housing market? Compare the purchase price, cash needed to close and monthly payment before deciding what to ask for.",
+  "category": "Buying a Home",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "sourcesCheckedAt": "2026-11-30",
+  "status": "published",
+  "image": {
+    "src": "/images/blog/boxing-coach-home-offer.webp",
+    "alt": "AI-created illustration of Chris Butler as a blonde boxing coach holding a homebuying strategy clipboard in a boxing ring"
+  },
+  "takeaway": "A lower price and a closing-cost credit solve different problems. Compare both before making your offer.",
+  "sections": [
+    {
+      "heading": "You do not have to fight harder",
+      "paragraphs": [
+        "If buying a home feels like going a few rounds with the housing market, take a breath. My latest post as The Loan Playbook, my social media persona, has a simple message: fight smarter. That starts with understanding which parts of an offer could improve your situation.",
+        "Your real estate agent can help evaluate a property's pricing and negotiate with the seller. I can help you compare the financing. Together, those conversations should answer one question: does this purchase work for your budget?"
+      ]
+    },
+    {
+      "heading": "Compare a lower price with help at closing",
+      "paragraphs": [
+        "A price reduction lowers what you pay for the home. Depending on your down payment and financing, it can also reduce how much you borrow and your monthly principal-and-interest payment.",
+        "A seller concession can work differently. The seller may agree to contribute toward eligible closing costs, reducing the cash you need to bring to closing. The CFPB notes that these credits are negotiable and may involve a trade-off in the purchase price. They are not automatically free money.",
+        "Imagine comparing an offer with a lower price against one with a higher price and a seller credit. Neither wins just because one number looks better. Ask for both scenarios showing your cash to close, monthly payment and loan balance. Keeping cash available for moving or unexpected repairs may matter to you, but weigh that against the financing costs."
+      ]
+    },
+    {
+      "heading": "Build the offer around your real life",
+      "paragraphs": [
+        "Credits have rules. For example, Fannie Mae limits financing concessions and does not allow ordinary seller contributions to cover the buyer's down payment. Have your lender confirm the allowable amount and uses for your particular loan before your agent writes the request.",
+        "The seller can say no, and negotiating room varies by property. A credit also cannot fix a payment that stretches your budget too far.",
+        "You do not need a perfect market to ask better questions. Bring me the property, your budget and the terms you are considering. At Broadview Lending, we can compare the options before you decide on your next move."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Watch Chris's original Loan Playbook TikTok",
+      "href": "https://www.tiktok.com/@theloanplaybook/video/7714037310878141726"
+    },
+    {
+      "label": "CFPB — Closing costs and who pays them",
+      "href": "https://www.consumerfinance.gov/ask-cfpb/what-fees-or-charges-are-paid-when-closing-on-a-mortgage-and-who-pays-them-en-1845/"
+    },
+    {
+      "label": "Fannie Mae — Interested party contributions",
+      "href": "https://selling-guide.fanniemae.com/sel/b3-4.1-02/interested-party-contributions-ipcs"
+    }
+  ],
+  "relatedSlugs": [
+    "two-mortgage-quotes-one-fair-comparison",
+    "your-home-budget-needs-a-life-budget",
+    "twenty-percent-down-is-not-the-only-start"
+  ],
+  "productLinks": [
+    {
+      "label": "Explore homebuying options",
+      "href": "/buy"
+    }
+  ],
+  "nextStep": {
+    "label": "Talk to Chris about your offer",
+    "href": "/contact"
+  }
+}
