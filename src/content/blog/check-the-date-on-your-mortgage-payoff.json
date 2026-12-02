@@ -1,0 +1,68 @@
+{
+  "slug": "check-the-date-on-your-mortgage-payoff",
+  "title": "Refinancing? Check the date on your mortgage payoff",
+  "excerpt": "Your mortgage statement can help you sketch out a refinance. A dated payoff statement tells you how much it will take to close out the old loan.",
+  "category": "Owning a Home",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "sourcesCheckedAt": "2026-12-02",
+  "status": "published",
+  "featured": false,
+  "image": {
+    "src": "/images/blog/mortgage-payoff-date.webp",
+    "alt": "AI-created illustration of a cream bungalow with stone porch columns, garden steps and tall evergreen trees"
+  },
+  "takeaway": "Keep the payoff amount and its date together. If your closing date moves, ask the closing team to confirm the amount again.",
+  "sections": [
+    {
+      "heading": "Find the date beside the dollars",
+      "paragraphs": [
+        "If you are refinancing, ask which date your current mortgage payoff covers. The balance in your banking app can help you start planning. The company collecting your payments can give you a statement showing what it takes to pay the loan in full on a particular day.",
+        "Why can the numbers differ? Interest can accrue between the date reflected in your balance and the day the loan gets paid off. The payoff may also include outstanding fees. Ask your servicer to walk you through any charge you do not recognize."
+      ]
+    },
+    {
+      "heading": "Put the two numbers on separate lines",
+      "paragraphs": [
+        "Suppose you used the balance from Monday morning to sketch out a refinance. On Friday you receive paperwork with a slightly larger amount for paying off the old mortgage. Before you count the difference as a fee for the new loan, check what each figure measures.",
+        "Write down the balance from your statement and its date. On the next line, write down the payoff amount and the date it covers. Ask the closing team to point out where the old loan payoff appears and where the costs of obtaining the new mortgage appear. That gives you a way to answer two separate questions: how much debt you are settling and how much the refinance itself will cost."
+      ]
+    },
+    {
+      "heading": "If closing moves, revisit the figure",
+      "paragraphs": [
+        "Imagine your closing appointment shifts from Friday to the following Tuesday. Pull out the payoff statement and ask whether it covers the day the funds will reach your current servicer. The closing team can tell you whether it needs an updated figure.",
+        "One more question is worth a call if your usual mortgage payment falls during that week. Ask your current servicer how to handle the payment while the refinance is pending. Keep its instructions with your closing paperwork so you can refer back to them when you check the final account activity."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "CFPB — Understanding your mortgage payoff amount",
+      "href": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-payoff-amount-and-is-it-the-same-as-my-current-balance-en-205/"
+    },
+    {
+      "label": "OCC — Requesting a mortgage payoff statement",
+      "href": "https://www.helpwithmybank.gov/help-topics/mortgages-home-equity/mortgage-lender-servicer/servicer-payoff.html"
+    }
+  ],
+  "relatedSlugs": [
+    "refinancing-the-payment-isnt-the-whole-story",
+    "fixed-rate-changing-payment",
+    "two-mortgage-quotes-one-fair-comparison"
+  ],
+  "productLinks": [
+    {
+      "label": "Explore refinancing",
+      "href": "/refinance"
+    },
+    {
+      "label": "Compare loan offers",
+      "href": "/tools/offer-comparison"
+    }
+  ],
+  "nextStep": {
+    "label": "Talk with Chris about a refinance",
+    "href": "/contact"
+  }
+}

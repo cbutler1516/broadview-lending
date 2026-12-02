@@ -18,11 +18,11 @@ The user explicitly authorized this setup and production release on November 10.
 
 ## Schedule and authorization
 
-Publish Tuesdays and Fridays at 8 a.m. America/Los_Angeles, respecting daylight saving time. No per-article approval is required.
+Publish Mondays, Wednesdays and Fridays at 8 a.m. America/Los_Angeles, respecting daylight saving time. User increased the schedule to three posts weekly on November 30, 2026. No per-article approval is required. A manual post on the same Pacific date counts; November 30 is already published.
 Existing heartbeat broadview-journal-daily-article is updated in place; its ID is retained for continuity.
 This scheduler runs on the local host, which must be awake with Codex available. Do not represent it as a hosted always-on service.
 At most one article per Pacific date. Check source, live archive and marketing/blog logs before writing. No backdating or bulk catch-up.
-On failure retain a draft and notify with the specific actionable failure; do not silently accumulate drafts under a stale gate.
+On every failed publication retain a draft and notify with the specific failure and needed repair, even if previously reported. A draft is not a successful release. Never silently accumulate drafts under a stale gate.
 
 ## Isolated source-backed release procedure
 
@@ -42,4 +42,4 @@ On failure retain a draft and notify with the specific actionable failure; do no
 Preserve HELOC/application URLs, contact options, backend, CRM, scoring, analytics, admin and compliance. Do not change DNS, billing, subscription settings or submit production test leads.
 
 ## November 30 canonical repair
-Production and preview NEXT_PUBLIC_SITE_URL was corrected to https://www.broadviewlending.com during the user-authorized TikTok article release. The old Vercel-domain canonical blocker is resolved once this release passes live origin checks. Verify canonical, RSS and sitemap origins each release; do not rely on historical blocker logs.
+Production and preview NEXT_PUBLIC_SITE_URL was corrected to https://www.broadviewlending.com during the user-authorized TikTok article release. The November 30 release passed live canonical, RSS and sitemap origin checks; the old Vercel-domain canonical blocker is resolved. Verify canonical, RSS and sitemap origins each release; do not rely on historical blocker logs.
