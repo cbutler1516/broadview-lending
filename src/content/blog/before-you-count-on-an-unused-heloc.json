@@ -1,0 +1,59 @@
+{
+  "slug": "before-you-count-on-an-unused-heloc",
+  "title": "Before you count on an unused HELOC",
+  "excerpt": "A credit line can be part of your plan, but check access before promising money to a project.",
+  "category": "Owning a Home",
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "sourcesCheckedAt": "2026-12-04",
+  "status": "published",
+  "image": {
+    "src": "/images/blog/heloc-second-chapter.webp",
+    "alt": "AI-created illustration of a bright wood kitchen with an island and doors opening onto a garden"
+  },
+  "takeaway": "Check available credit and account terms before making a commitment that depends on borrowing.",
+  "sections": [
+    {
+      "heading": "Give the plan a quick reality check",
+      "paragraphs": [
+        "Imagine a contractor offering an opening next month. You remember the home equity line you opened a while ago and mentally set aside part of it for the deposit. Before accepting the schedule, check what is available today and how your account works.",
+        "Start with the latest statement and any notices from the lender. Write down the amount you hope to borrow, when you need it and the payments your household could manage. That makes the next conversation specific instead of relying on the number you remember from opening day."
+      ]
+    },
+    {
+      "heading": "Available credit can change",
+      "paragraphs": [
+        "The CFPB explains that a lender may restrict additional HELOC borrowing if the home's value declines significantly. It may also freeze access when financial circumstances change and the lender believes the borrower cannot make the payments. An unused line should not be treated as a guaranteed supply of money.",
+        "Ask your lender whether borrowing is currently available, whether minimum draws or fees apply, and when the borrowing period ends. These questions concern your existing agreement; they do not mean that every HELOC has the same features or that a restriction is about to happen."
+      ]
+    },
+    {
+      "heading": "Leave room to change the project",
+      "paragraphs": [
+        "Before committing, consider what you would do if the amount available were smaller than expected. Could the work happen in stages? Could a nonessential purchase wait? Keep those options beside the project estimate so your plan has more than one route.",
+        "Borrowing against a home also puts the home at risk if payments cannot be made. Review affordability as carefully as access. Chris can help you discuss the financing choices, while your current lender can confirm the status and rules of your existing line. A few clear answers now can make the conversation with a contractor much calmer."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "CFPB — What is a home equity line of credit?",
+      "href": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-line-of-credit-heloc-en-107/"
+    }
+  ],
+  "relatedSlugs": [
+    "renovation-wish-list-meet-real-life-budget",
+    "your-home-budget-needs-a-life-budget",
+    "refinancing-the-payment-isnt-the-whole-story"
+  ],
+  "productLinks": [
+    {
+      "label": "Explore home equity options",
+      "href": "/heloc"
+    }
+  ],
+  "nextStep": {
+    "label": "Talk with Chris about your project",
+    "href": "/contact"
+  }
+}
