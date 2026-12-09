@@ -1,0 +1,68 @@
+{
+  "slug": "your-rate-lock-needs-a-calendar",
+  "title": "Your rate lock needs a calendar, not a crystal ball",
+  "excerpt": "A mortgage rate lock is a timing agreement, not a prediction. Check the deadline and the fine print before you stop watching the clock.",
+  "category": "Rates, Simply",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "sourcesCheckedAt": "2026-12-09",
+  "status": "published",
+  "featured": false,
+  "image": {
+    "src": "/images/blog/rate-lock-calendar.webp",
+    "alt": "AI-created illustration of a welcoming cream Craftsman home with a front porch beneath leafy trees"
+  },
+  "takeaway": "Before celebrating a locked rate, put its expiration date on your calendar and ask what happens if closing moves. Clarity beats guessing where rates go next.",
+  "sections": [
+    {
+      "heading": "First, check whether it is actually locked",
+      "paragraphs": [
+        "A rate lock generally holds your mortgage interest rate for an agreed period before closing, provided the conditions are met. It is not an unlimited reservation. A rate mentioned in a conversation or shown in an estimate is not automatically locked.",
+        "Look near the top of the first page of your Loan Estimate for the lock status and expiration. Then ask your lender to confirm the terms. Think of this as checking the checkout date on a hotel reservation: the calendar matters just as much as the price."
+      ]
+    },
+    {
+      "heading": "Give the closing schedule a reality check",
+      "paragraphs": [
+        "Compare the expiration with your expected closing date. Ask whether the timeline leaves room for outstanding documents or other unfinished steps. If the dates look tight, raise the question now rather than during the moving-truck scramble.",
+        "An extension may cost money, and policies vary. Ask what an extension would cost, who would pay, and whether choosing a longer lock now changes the price. The CFPB notes that a delay caused by processing can still leave you facing an extension fee. Get the explanation in writing so you can refer back to it."
+      ]
+    },
+    {
+      "heading": "Keep the rest of the application steady",
+      "paragraphs": [
+        "A lock does not freeze every detail of your loan. Changes to the loan amount, down payment, credit or documented income can affect the terms. Tell your lender about changes promptly, and ask before taking on new debt while your application is underway.",
+        "If market rates fall, do not assume your locked rate falls with them. Ask what your agreement permits rather than planning around an exception. You can also ask your advisor to walk through the full offer again, including costs and timing. A useful conversation ends with a clear deadline and next steps, not a confident prediction about tomorrow's headlines."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "CFPB — What is a mortgage rate lock?",
+      "href": "https://www.consumerfinance.gov/ask-cfpb/whats-a-lock-in-or-a-rate-lock-en-143/"
+    },
+    {
+      "label": "CFPB — Choosing an offer and checking lock timing",
+      "href": "https://www.consumerfinance.gov/owning-a-home/compare/choose-loan-offer/"
+    }
+  ],
+  "relatedSlugs": [
+    "two-mortgage-quotes-one-fair-comparison",
+    "fed-headlines-and-your-mortgage-arent-twins",
+    "your-home-budget-needs-a-life-budget"
+  ],
+  "productLinks": [
+    {
+      "label": "Explore homebuying options",
+      "href": "/buy"
+    },
+    {
+      "label": "Compare mortgage offers",
+      "href": "/buy/compare-mortgage-offers"
+    }
+  ],
+  "nextStep": {
+    "label": "Talk through your financing timeline",
+    "href": "/contact"
+  }
+}
