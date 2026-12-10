@@ -4,6 +4,7 @@ type Packet = {
   key: string;
   origin: string;
   entry: string;
+  indexPath?: string;
   files: Record<string, string>;
 };
 
@@ -34,7 +35,7 @@ export async function GET(
   if (!Object.hasOwn(packet.files, file)) return missing();
 
   // Only serve the bytes approved for this packet, even if its upstream changes.
-  const sourcePath = file === "index.html" ? "/" : file.replace(/\.html$/, "");
+  const sourcePath = file === "index.html" ? (packet.indexPath ?? "/") : file.replace(/\.html$/, "");
   const upstream = await fetch(new URL(sourcePath, packet.origin), {
     redirect: "error", next: { revalidate: 300 }, signal: AbortSignal.timeout(15000),
   });
