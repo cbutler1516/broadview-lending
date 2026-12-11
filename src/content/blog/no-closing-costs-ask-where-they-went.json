@@ -1,0 +1,64 @@
+{
+  "slug": "no-closing-costs-ask-where-they-went",
+  "title": "No closing costs? Ask where they went.",
+  "excerpt": "A refinance offer can sound wonderfully simple until you ask how the costs are paid. That question is worth asking before you compare monthly payments.",
+  "category": "Owning a Home",
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "sourcesCheckedAt": "2026-12-11",
+  "status": "published",
+  "featured": false,
+  "image": {
+    "src": "/images/blog/no-closing-cost-refinance.webp",
+    "alt": "AI-created illustration of a green Craftsman home with a timber porch among evergreen trees"
+  },
+  "takeaway": "Less cash at closing does not necessarily mean a less expensive loan. Ask whether costs are covered by a lender credit, added to your balance or still paid out of pocket.",
+  "sections": [
+    {
+      "heading": "Start with the explanation, not the headline",
+      "paragraphs": [
+        "Imagine opening two refinance offers at the kitchen table. One asks you to pay closing costs. The other advertises no closing costs. Before declaring a winner, ask each lender to explain where those expenses go. The label alone cannot tell you which offer fits your plans.",
+        "One common approach is a lender credit tied to a higher interest rate. You bring less money for covered costs, but accept a higher rate than the comparable option without that credit. Ask what the credit covers and whether any expenses remain."
+      ]
+    },
+    {
+      "heading": "Check the new balance, too",
+      "paragraphs": [
+        "Another approach adds closing costs to the new loan amount, where permitted. Those costs have not disappeared: they become part of what you borrow and repay with interest. Compare the proposed balance with the amount needed to pay off your existing mortgage.",
+        "Also ask about prepaid interest, taxes, insurance and escrow funding. An offer that covers certain loan fees does not automatically answer every cash-to-close question. Request an itemized explanation rather than assuming the advertised label means you will bring nothing."
+      ]
+    },
+    {
+      "heading": "Make the comparison personal",
+      "paragraphs": [
+        "Ask for side-by-side options showing cash needed, loan amount, rate, payment and total costs over several possible timeframes. The CFPB suggests considering the shortest, longest and most likely periods you might keep the loan. That makes your timeline part of the decision instead of an afterthought.",
+        "Bring a simple note to the conversation: what you want the refinance to accomplish, what cash you want to keep available and what might change your plans. You do not need a perfect prediction. You need a clear explanation of each tradeoff before choosing an offer."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "CFPB — Understanding no-closing-cost refinancing",
+      "href": "https://www.consumerfinance.gov/ask-cfpb/is-there-such-a-thing-as-a-no-cost-or-no-closing-loan-or-refinancing-en-141/"
+    },
+    {
+      "label": "CFPB — Comparing lender credits and points",
+      "href": "https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/"
+    }
+  ],
+  "relatedSlugs": [
+    "refinancing-the-payment-isnt-the-whole-story",
+    "two-mortgage-quotes-one-fair-comparison",
+    "your-home-budget-needs-a-life-budget"
+  ],
+  "productLinks": [
+    {
+      "label": "Explore refinance options",
+      "href": "/refinance"
+    }
+  ],
+  "nextStep": {
+    "label": "Talk through your refinance options",
+    "href": "/contact"
+  }
+}
