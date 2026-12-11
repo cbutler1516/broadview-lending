@@ -1,4 +1,4 @@
-import { HOMEBRIDGE_HELOC } from "@/lib/heloc/homebridge";
+import { HELOC_APPLICATION } from "@/lib/heloc/application";
 import Image from "next/image";
 import { LoanPlaybookLinks } from "@/components/loan-playbook-links";
 import Link from "next/link";
@@ -99,12 +99,12 @@ export function Footer({ helocApplication = false }: { helocApplication?: boolea
               </p>
               <ul className="flex flex-col gap-2.5">
                 {section.links.map((link) => (
-                  <li key={`${link.href}-${helocApplication && link.href === APPLICATION_CTA.href ? HOMEBRIDGE_HELOC.label : link.label}`}>
+                  <li key={`${link.href}-${helocApplication && link.href === APPLICATION_CTA.href ? HELOC_APPLICATION.label : link.label}`}>
                     <Link
-                      href={helocApplication && link.href === APPLICATION_CTA.href ? HOMEBRIDGE_HELOC.href : link.href}
+                      href={helocApplication && link.href === APPLICATION_CTA.href ? HELOC_APPLICATION.href : link.href}
                       className="inline-flex min-h-[44px] items-center text-sm text-slate-400 hover:text-white transition-colors duration-200 focus-visible:outline-none focus-visible:text-white focus-visible:underline rounded-sm"
                     >
-                      {helocApplication && link.href === APPLICATION_CTA.href ? HOMEBRIDGE_HELOC.label : link.label}
+                      {helocApplication && link.href === APPLICATION_CTA.href ? HELOC_APPLICATION.label : link.label}
                     </Link>
                   </li>
                 ))}

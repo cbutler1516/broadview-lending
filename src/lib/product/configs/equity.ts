@@ -1,4 +1,4 @@
-import { HELOC_PRODUCT } from "@/lib/product/configs/heloc-homebridge";
+import { HELOC_PRODUCT } from "@/lib/product/configs/heloc";
 export { HELOC_PRODUCT };
 import {
   advisorSection,
